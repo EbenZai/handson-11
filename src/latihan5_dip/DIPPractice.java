@@ -1,7 +1,15 @@
 package latihan5_dip;
 
-// import latihan5_dip.good.*; // Uncomment setelah refactoring selesai
 
+
+import latihan5_dip.good.*; // Uncomment setelah refactoring selesai
+import latihan5_dip.good.DatabaseTransactionLogger;
+import latihan5_dip.good.StripePaymentGateway;
+import latihan5_dip.good.EmailNotificationSender;
+import latihan5_dip.good.LuhnCardValidator;
+import latihan5_dip.good.PaymentService;
+import latihan5_dip.good.RuleBasedFraudDetector;
+import latihan5_dip.good.PayPalPaymentGateway;
 public class DIPPractice {
     public static void main(String[] args) {
         /*
@@ -97,7 +105,7 @@ public class DIPPractice {
          */
 
         // UNCOMMENT CODE DI BAWAH SETELAH REFACTORING SELESAI
-        /*
+
         System.out.println("--- Setup 1: Stripe Payment Gateway ---");
         // Create concrete implementations (low-level modules)
         CardValidator cardValidator = new LuhnCardValidator();
@@ -155,7 +163,7 @@ public class DIPPractice {
         System.out.println("✓ Reusable - PaymentService bisa digunakan dengan berbagai implementasi");
         System.out.println("✓ Follow DIP - High-level module depend on abstractions");
         System.out.println("✓ Open for extension - Mudah tambah payment gateway baru");
-        */
+
 
         /*
          * EKSPEKTASI OUTPUT:

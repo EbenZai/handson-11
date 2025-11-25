@@ -11,7 +11,7 @@ public interface Editable {
      *
      * @param content - New content to write
      */
-    /*
+
     void edit(String content);
-    */
+
 }

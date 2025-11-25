@@ -4,7 +4,7 @@ package latihan5_dip.good;
 public class RuleBasedFraudDetector implements FraudDetector {
 
     // TODO: Uncomment dan implementasikan
-    /*
+
     @Override
     public boolean checkFraud(String cardNumber, double amount) {
         System.out.println("[RuleBasedFraudDetector] Checking fraud with rules for amount: " + amount);
@@ -23,5 +23,5 @@ public class RuleBasedFraudDetector implements FraudDetector {
         System.out.println("[RuleBasedFraudDetector] No fraud detected ✓");
         return false;
     }
-    */
+
 }

@@ -11,7 +11,7 @@ public class ImageDocument implements Readable, Resizable {
     // 2. Resizable - bisa diresize (unique untuk image)
     // TIDAK implement Editable, Printable, Calculable
 
-    /*
+
     public ImageDocument(String filename) {
         this.filename = filename;
     }
@@ -25,5 +25,5 @@ public class ImageDocument implements Readable, Resizable {
     public void resize(int width, int height) {
         System.out.println("[ImageDocument] Resizing Image: " + filename + " to " + width + "x" + height);
     }
-    */
+
 }

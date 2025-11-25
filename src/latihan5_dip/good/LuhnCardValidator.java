@@ -4,7 +4,7 @@ package latihan5_dip.good;
 public class LuhnCardValidator implements CardValidator {
 
     // TODO: Uncomment dan implementasikan
-    /*
+
     @Override
     public boolean validate(String cardNumber) {
         System.out.println("[LuhnCardValidator] Validating card using Luhn algorithm: " + cardNumber);
@@ -22,5 +22,5 @@ public class LuhnCardValidator implements CardValidator {
         System.out.println("[LuhnCardValidator] Card is valid ✓");
         return true;
     }
-    */
+
 }

@@ -14,7 +14,7 @@ public interface CardValidator {
      * @param cardNumber - Card number to validate
      * @return true if valid, false otherwise
      */
-    /*
+
     boolean validate(String cardNumber);
-    */
+
 }

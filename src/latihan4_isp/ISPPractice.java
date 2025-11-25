@@ -1,6 +1,18 @@
 package latihan4_isp;
 
-// import latihan4_isp.good.*; // Uncomment setelah refactoring selesai
+ import latihan4_isp.good.*; // Uncomment setelah refactoring selesai
+
+
+ import java.util.List;
+ import java.util.ArrayList;
+
+ import latihan4_isp.good.PdfDocument;
+ import latihan4_isp.good.WordDocument;
+ import latihan4_isp.good.SpreadsheetDocument;
+ import latihan4_isp.good.ImageDocument;
+
+ import latihan4_isp.good.Printable;
+ import latihan4_isp.good.Readable;
 
 public class ISPPractice {
     public static void main(String[] args) {
@@ -108,7 +120,7 @@ public class ISPPractice {
          */
 
         // UNCOMMENT CODE DI BAWAH SETELAH REFACTORING SELESAI
-        /*
+
         System.out.println("--- Testing PDF Document ---");
         PdfDocument goodPdf = new PdfDocument("Contract.pdf");
         goodPdf.read();
@@ -159,7 +171,7 @@ public class ISPPractice {
         System.out.println("✓ Type-safe - Compile-time checking, bukan runtime exception");
         System.out.println("✓ Clean - Tidak ada method yang throw UnsupportedOperationException");
         System.out.println("✓ Extensible - Mudah tambah document type baru dengan capability mix & match");
-        */
+
 
         /*
          * EKSPEKTASI OUTPUT:

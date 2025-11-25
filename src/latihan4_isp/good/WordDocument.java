@@ -10,7 +10,7 @@ public class WordDocument implements Readable, Editable, Printable {
     // 2. Editable - bisa diedit
     // 3. Printable - bisa dicetak
 
-    /*
+
     public WordDocument(String filename) {
         this.filename = filename;
     }
@@ -29,5 +29,5 @@ public class WordDocument implements Readable, Editable, Printable {
     public void print() {
         System.out.println("[WordDocument] Printing Word: " + filename);
     }
-    */
+
 }

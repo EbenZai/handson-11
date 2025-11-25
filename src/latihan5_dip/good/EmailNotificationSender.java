@@ -4,7 +4,7 @@ package latihan5_dip.good;
 public class EmailNotificationSender implements NotificationSender {
 
     // TODO: Uncomment dan implementasikan
-    /*
+
     @Override
     public void sendNotification(String recipient, String message) {
         System.out.println("[EmailNotificationSender] Sending email to: " + recipient);
@@ -13,5 +13,5 @@ public class EmailNotificationSender implements NotificationSender {
         // In real implementation, would use email service:
         // - SendGrid, Mailgun, AWS SES, etc.
     }
-    */
+
 }

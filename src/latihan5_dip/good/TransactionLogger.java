@@ -16,7 +16,7 @@ public interface TransactionLogger {
      * @param amount - Transaction amount
      * @param status - Transaction status (SUCCESS/FAILED)
      */
-    /*
+
     void log(String transactionId, double amount, String status);
-    */
+
 }

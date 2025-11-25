@@ -16,7 +16,7 @@ public interface NotificationSender {
      * @param recipient - Recipient address (email/phone)
      * @param message - Notification message
      */
-    /*
+
     void sendNotification(String recipient, String message);
-    */
+
 }

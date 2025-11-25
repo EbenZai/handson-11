@@ -4,7 +4,7 @@ package latihan5_dip.good;
 public class DatabaseTransactionLogger implements TransactionLogger {
 
     // TODO: Uncomment dan implementasikan
-    /*
+
     @Override
     public void log(String transactionId, double amount, String status) {
         System.out.println("[DatabaseTransactionLogger] Logging to database: " + transactionId +
@@ -13,5 +13,5 @@ public class DatabaseTransactionLogger implements TransactionLogger {
         // In real implementation, would save to database:
         // INSERT INTO transactions (id, amount, status, created_at) VALUES (...)
     }
-    */
+
 }

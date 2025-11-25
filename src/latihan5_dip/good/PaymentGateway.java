@@ -16,7 +16,7 @@ public interface PaymentGateway {
      * @param amount - Amount to charge
      * @return transaction ID
      */
-    /*
+
     String charge(String cardNumber, double amount);
-    */
+
 }

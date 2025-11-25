@@ -11,7 +11,7 @@ public class PdfDocument implements Readable, Printable {
     // 2. Printable - karena PDF bisa dicetak
     // TIDAK implement Editable, Calculable, Resizable
 
-    /*
+
     public PdfDocument(String filename) {
         this.filename = filename;
     }
@@ -25,5 +25,5 @@ public class PdfDocument implements Readable, Printable {
     public void print() {
         System.out.println("[PdfDocument] Printing PDF: " + filename);
     }
-    */
+
 }

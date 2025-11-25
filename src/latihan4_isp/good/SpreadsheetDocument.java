@@ -12,7 +12,7 @@ public class SpreadsheetDocument implements Readable, Editable, Printable, Calcu
     // 3. Printable - bisa dicetak
     // 4. Calculable - bisa kalkulasi (unique untuk spreadsheet)
 
-    /*
+
     public SpreadsheetDocument(String filename) {
         this.filename = filename;
     }
@@ -36,5 +36,5 @@ public class SpreadsheetDocument implements Readable, Editable, Printable, Calcu
     public void calculate(String formula) {
         System.out.println("[SpreadsheetDocument] Calculating formula: " + formula + " = 5500");
     }
-    */
+
 }

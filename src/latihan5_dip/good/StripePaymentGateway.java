@@ -4,7 +4,7 @@ package latihan5_dip.good;
 public class StripePaymentGateway implements PaymentGateway {
 
     // TODO: Uncomment dan implementasikan
-    /*
+
     @Override
     public String charge(String cardNumber, double amount) {
         System.out.println("[StripePaymentGateway] Processing payment via Stripe");
@@ -16,5 +16,5 @@ public class StripePaymentGateway implements PaymentGateway {
 
         return transactionId;
     }
-    */
+
 }

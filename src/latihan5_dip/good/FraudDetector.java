@@ -16,7 +16,7 @@ public interface FraudDetector {
      * @param amount - Transaction amount
      * @return true if fraud detected, false otherwise
      */
-    /*
+
     boolean checkFraud(String cardNumber, double amount);
-    */
+
 }

@@ -5,13 +5,13 @@ package latihan4_isp.good;
 public interface Calculable {
 
     // TODO: Uncomment dan implementasikan
-
+/*
      * Calculate formula
      * Hanya Spreadsheet yang punya capability ini
      *
      * @param formula - Formula to calculate (e.g., "SUM(A1:A10)")
 
-
+*/
     void calculate(String formula);
 
 }

@@ -10,7 +10,7 @@ public class PaymentService {
     // 2. Receive dependencies via CONSTRUCTOR (Dependency Injection)
     // 3. Tidak create dependencies dengan 'new' di dalam class
 
-    /*
+
     // Depend on ABSTRACTIONS (interfaces)
     private final CardValidator cardValidator;
     private final FraudDetector fraudDetector;
@@ -54,5 +54,5 @@ public class PaymentService {
         // Step 5: Send notification
         notificationSender.sendNotification(customerEmail, "Payment Successful - Amount: Rp " + amount);
     }
-    */
+
 }

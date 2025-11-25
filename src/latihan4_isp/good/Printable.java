@@ -9,7 +9,7 @@ public interface Printable {
      * Print document
      * Hanya document yang bisa dicetak yang implement ini
      */
-    /*
+
     void print();
-    */
+
 }
